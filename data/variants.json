@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "variants": [
+    {
+      "id": "master",
+      "label": "Master CV",
+      "public": true,
+      "noindex": false,
+      "summaryKey": "master",
+      "sections": [
+        "skills",
+        "work",
+        "projects",
+        "education",
+        "certificates",
+        "languages"
+      ],
+      "skillGroupIds": [
+        "software-engineering",
+        "product",
+        "delivery",
+        "analytics"
+      ],
+      "work": [
+        {
+          "id": "acme-systems-2025"
+        },
+        {
+          "id": "northstar-commerce-2023"
+        },
+        {
+          "id": "horizon-labs-2022"
+        }
+      ],
+      "projects": [
+        {
+          "id": "pulse-workbench"
+        },
+        {
+          "id": "b2b-ops-portal"
+        },
+        {
+          "id": "field-ops-pilot"
+        }
+      ]
+    }
+  ]
+}

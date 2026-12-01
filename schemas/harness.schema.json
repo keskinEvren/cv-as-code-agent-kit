@@ -1,0 +1,42 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "My Dev Space harness configuration",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["project", "commands"],
+  "properties": {
+    "project": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["name", "purpose"],
+      "properties": {
+        "name": {"type": "string", "minLength": 1},
+        "purpose": {"type": "string", "minLength": 1}
+      }
+    },
+    "commands": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["name", "command", "profiles", "required"],
+        "properties": {
+          "name": {"type": "string", "pattern": "^[a-z0-9][a-z0-9-]*$"},
+          "command": {
+            "type": "array",
+            "minItems": 1,
+            "items": {"type": "string", "minLength": 1}
+          },
+          "profiles": {
+            "type": "array",
+            "minItems": 1,
+            "items": {"enum": ["fast", "full"]},
+            "uniqueItems": true
+          },
+          "required": {"type": "boolean"},
+          "timeoutSeconds": {"type": "integer", "minimum": 1}
+        }
+      }
+    }
+  }
+}

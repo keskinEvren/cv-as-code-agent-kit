@@ -1,0 +1,7 @@
+---
+description: Route Cursor to the canonical My Dev Space workflow
+alwaysApply: true
+---
+
+Read and follow `AGENTS.md`. Load only the relevant focused skill and documents
+routed by that file. This adapter is not a separate source of policy.

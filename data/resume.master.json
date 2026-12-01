@@ -1,0 +1,262 @@
+{
+  "meta": {
+    "schemaVersion": 1,
+    "lastImportedFrom": "Open-Source Template Example",
+    "sourceStatus": "template-example",
+    "notes": [
+      "Replace this example data—or add gitignored data/resume.local.json and data/variants.local.json—with your own verified career facts."
+    ]
+  },
+  "basics": {
+    "name": "Alex Rivera",
+    "location": "Berlin, Germany (Remote)",
+    "email": "alex@example.com",
+    "phone": "+1 555 010 2026",
+    "headline": "Full-Stack Engineer & Product Builder",
+    "portfolioUrl": "https://example.dev",
+    "githubUrl": "https://github.com/alexrivera-example",
+    "linkedinUrl": "https://linkedin.com/in/alexrivera-example"
+  },
+  "summaries": {
+    "master": "Full-Stack Engineer and Product Builder with hands-on experience shipping TypeScript, Next.js, React, PostgreSQL, and Python systems from product scoping to zero-downtime production. Focused on internal B2B platforms, ERP/API integrations, automated testing, and practical AI tooling."
+  },
+  "skills": [
+    {
+      "id": "software-engineering",
+      "label": "Software Engineering",
+      "items": [
+        "TypeScript",
+        "Next.js",
+        "React",
+        "PostgreSQL",
+        "Prisma",
+        "Python",
+        "REST APIs",
+        "RBAC",
+        "Vitest",
+        "Playwright",
+        "Tailwind CSS"
+      ]
+    },
+    {
+      "id": "product",
+      "label": "Product & Delivery",
+      "items": [
+        "Product Requirements (PRDs)",
+        "Backlog Prioritization",
+        "Cross-functional Delivery",
+        "Stakeholder Alignment",
+        "Workflow Optimization"
+      ]
+    },
+    {
+      "id": "delivery",
+      "label": "Operations & Reliability",
+      "items": [
+        "CI/CD Pipelines",
+        "Blue-Green Deployment",
+        "Automated Testing",
+        "Release Coordination"
+      ]
+    },
+    {
+      "id": "analytics",
+      "label": "Analytics & Growth",
+      "items": [
+        "GA4",
+        "Google Tag Manager",
+        "Conversion Attribution",
+        "SQL Reporting"
+      ]
+    }
+  ],
+  "work": [
+    {
+      "id": "acme-systems-2025",
+      "company": "Acme B2B Systems",
+      "location": "Remote",
+      "position": "Full-Stack Product Engineer",
+      "startDate": "2025-02",
+      "endDate": null,
+      "current": true,
+      "visibility": "public",
+      "bullets": [
+        {
+          "id": "crm-platform",
+          "text": "Built an internal B2B Sales & CRM web application (Next.js, React, TypeScript, PostgreSQL, Prisma) to consolidate customer accounts, sales calls, and manager reporting."
+        },
+        {
+          "id": "erp-sync",
+          "text": "Integrated read-only ERP queries and cached balance views so account managers inspect live customer balances, statements, and credit limits in one screen."
+        },
+        {
+          "id": "quality-ci",
+          "text": "Secured production releases with role-based access control (RBAC), automated Vitest contract tests, and zero-downtime deployment scripts."
+        },
+        {
+          "id": "analytics-cli",
+          "text": "Created a Python CLI auditing GA4 and tag-manager conversion events, cutting manual tracking verification time across storefronts."
+        }
+      ],
+      "technologies": [
+        "Next.js",
+        "React",
+        "TypeScript",
+        "PostgreSQL",
+        "Prisma",
+        "Python",
+        "Vitest"
+      ]
+    },
+    {
+      "id": "northstar-commerce-2023",
+      "company": "Northstar Commerce",
+      "location": "Berlin, Germany",
+      "position": "Product Owner",
+      "startDate": "2023-06",
+      "endDate": "2025-01",
+      "current": false,
+      "visibility": "public",
+      "products": [
+        "Storefront",
+        "Courier App",
+        "Partner Portal"
+      ],
+      "bullets": [
+        {
+          "id": "prioritization",
+          "text": "Owned backlog prioritization across three operational products, balancing customer value, engineering capacity, and release cost."
+        },
+        {
+          "id": "requirements",
+          "text": "Translated field and stakeholder needs into clear PRDs and acceptance criteria for internal and partner engineering teams."
+        },
+        {
+          "id": "rollout",
+          "text": "Coordinated feature rollouts and workflow improvements across a 40-partner regional distribution network."
+        }
+      ]
+    },
+    {
+      "id": "horizon-labs-2022",
+      "company": "Horizon Labs",
+      "location": "Remote",
+      "position": "Frontend Developer Intern",
+      "startDate": "2022-06",
+      "endDate": "2022-09",
+      "current": false,
+      "visibility": "public",
+      "bullets": [
+        {
+          "id": "ui-components",
+          "text": "Implemented reusable TypeScript UI components and cross-device tests within an agile product team."
+        }
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "pulse-workbench",
+      "name": "Pulse Workbench",
+      "subtitle": "Personal Finance & AI Context OS",
+      "url": "https://example.dev/pulse",
+      "repositoryUrl": "https://github.com/alexrivera-example/pulse-workbench",
+      "repositoryVisibility": "public",
+      "visibility": "public",
+      "bullets": [
+        {
+          "id": "mcp-server",
+          "text": "Built a Streamable HTTP MCP server exposing structured finance and task tools with OAuth 2.1, scoped tokens, idempotency keys, and audit logging."
+        },
+        {
+          "id": "client-parser",
+          "text": "Engineered 100% client-side PDF/CSV statement parsing and atomic PostgreSQL RPC imports verified against embedded Postgres tests."
+        }
+      ],
+      "technologies": [
+        "Next.js",
+        "TypeScript",
+        "PostgreSQL",
+        "MCP",
+        "OAuth 2.1"
+      ]
+    },
+    {
+      "id": "b2b-ops-portal",
+      "name": "B2B Quote & ERP Portal",
+      "subtitle": "Internal Production Platform",
+      "url": null,
+      "repositoryUrl": null,
+      "repositoryVisibility": "private",
+      "visibility": "public",
+      "bullets": [
+        {
+          "id": "quote-pdf",
+          "text": "Built a split-screen Quote & Proforma PDF builder with automated email draft generation and encrypted credential storage."
+        },
+        {
+          "id": "rbac-tests",
+          "text": "Enforced tenant-safe authorization checks, rate limiting, and end-to-end schema validation across 40+ API routes."
+        }
+      ],
+      "technologies": [
+        "Next.js",
+        "PostgreSQL",
+        "Prisma",
+        "Vitest"
+      ]
+    },
+    {
+      "id": "field-ops-pilot",
+      "name": "Field Ops Pilot",
+      "subtitle": "Multi-Tenant Web & Mobile Check-In",
+      "url": null,
+      "repositoryUrl": null,
+      "repositoryVisibility": "private",
+      "visibility": "public",
+      "bullets": [
+        {
+          "id": "pilot-rollout",
+          "text": "Shipped a monorepo web cockpit and mobile check-in app used by 45+ field reps with GPS verification, visit heatmaps, and PostgreSQL RLS tenant isolation."
+        }
+      ],
+      "technologies": [
+        "Turborepo",
+        "Next.js",
+        "React Native",
+        "PostGIS"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "id": "example-univ-cs-2023",
+      "institution": "Example Institute of Technology",
+      "location": "Berlin, Germany",
+      "degree": "B.S. in Computer Engineering",
+      "graduationYear": "2023",
+      "visibility": "public"
+    }
+  ],
+  "certificates": [
+    {
+      "id": "fcc-js-example",
+      "name": "JavaScript Algorithms and Data Structures",
+      "issuer": "freeCodeCamp",
+      "date": "2022-05",
+      "visibility": "public"
+    }
+  ],
+  "languages": [
+    {
+      "id": "en",
+      "language": "English",
+      "proficiency": "Full Professional Proficiency"
+    },
+    {
+      "id": "de",
+      "language": "German",
+      "proficiency": "Conversational"
+    }
+  ]
+}

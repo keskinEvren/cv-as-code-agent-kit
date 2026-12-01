@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "slug": "example-fullstack",
+  "company": "Example Corp",
+  "role": "Senior Full-Stack Engineer",
+  "language": "en",
+  "baseVariantId": "master",
+  "headlineOverride": "Full-Stack Engineer | TypeScript, Next.js, PostgreSQL & B2B Systems",
+  "summaryOverride": "Full-Stack Engineer building production B2B web platforms, ERP integrations, and AI-connected tools with TypeScript, Next.js, React, PostgreSQL, Prisma, and Python—combining RBAC security, automated Vitest testing, and product ownership.",
+  "sections": [
+    "skills",
+    "work",
+    "projects",
+    "education",
+    "languages"
+  ],
+  "skillGroupIds": [
+    "software-engineering",
+    "delivery"
+  ],
+  "work": [
+    {
+      "id": "acme-systems-2025",
+      "bulletIds": [
+        "crm-platform",
+        "erp-sync",
+        "quality-ci",
+        "analytics-cli"
+      ]
+    },
+    {
+      "id": "northstar-commerce-2023",
+      "bulletIds": [
+        "requirements",
+        "rollout"
+      ]
+    },
+    {
+      "id": "horizon-labs-2022",
+      "bulletIds": [
+        "ui-components"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "pulse-workbench",
+      "bulletIds": [
+        "mcp-server",
+        "client-parser"
+      ]
+    },
+    {
+      "id": "b2b-ops-portal",
+      "bulletIds": [
+        "quote-pdf",
+        "rbac-tests"
+      ]
+    }
+  ],
+  "coverLetter": {
+    "greeting": "Dear Example Corp Hiring Team,",
+    "paragraphs": [
+      "I am applying for the Senior Full-Stack Engineer position at Example Corp. In my current role at Acme B2B Systems, I built an internal B2B Sales & CRM platform using Next.js, React, TypeScript, PostgreSQL, and Prisma, integrating read-only ERP balance queries and automated testing.",
+      "Previously as Product Owner at Northstar Commerce and creator of Pulse Workbench, I worked across requirement scoping, atomic PostgreSQL imports, and Streamable HTTP MCP integrations. I would welcome the chance to discuss how I can contribute to your team."
+    ],
+    "closing": "Best regards,",
+    "signature": "Alex Rivera"
+  },
+  "linkedinDm": {
+    "tr": "Merhaba, Example Corp bünyesindeki Senior Full-Stack Engineer pozisyonu için başvurumu iletmek istedim. Next.js, TypeScript, PostgreSQL/Prisma ve ERP entegrasyonları üzerine production B2B sistemler geliştirdim. Kısa bir tanışma görüşmesi yapabilirsek memnun olurum.",
+    "en": "Hi, I applied for the Senior Full-Stack Engineer role at Example Corp and wanted to reach out directly. At Acme B2B Systems I built a production B2B CRM and ERP integration using TypeScript, Next.js, PostgreSQL, and Prisma. Would love to connect briefly if you have a moment."
+  }
+}

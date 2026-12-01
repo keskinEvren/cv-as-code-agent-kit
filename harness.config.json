@@ -1,0 +1,85 @@
+{
+  "$schema": "./schemas/harness.schema.json",
+  "project": {
+    "name": "CV as Code Agent Kit",
+    "purpose": "Single-source CV system generating ATS-safe web and A4 PDF role variants from canonical JSON data"
+  },
+  "commands": [
+    {
+      "name": "structure",
+      "command": [
+        "python",
+        "scripts/harness.py",
+        "validate"
+      ],
+      "profiles": [
+        "fast",
+        "full"
+      ],
+      "required": true
+    },
+    {
+      "name": "validate-data",
+      "command": [
+        "npm",
+        "run",
+        "validate"
+      ],
+      "profiles": [
+        "fast",
+        "full"
+      ],
+      "required": true
+    },
+    {
+      "name": "lint",
+      "command": [
+        "npm",
+        "run",
+        "lint"
+      ],
+      "profiles": [
+        "fast",
+        "full"
+      ],
+      "required": true
+    },
+    {
+      "name": "typecheck",
+      "command": [
+        "npm",
+        "run",
+        "typecheck"
+      ],
+      "profiles": [
+        "fast",
+        "full"
+      ],
+      "required": true
+    },
+    {
+      "name": "test",
+      "command": [
+        "npm",
+        "test"
+      ],
+      "profiles": [
+        "fast",
+        "full"
+      ],
+      "required": true
+    },
+    {
+      "name": "build",
+      "command": [
+        "npm",
+        "run",
+        "build"
+      ],
+      "profiles": [
+        "full"
+      ],
+      "required": true
+    }
+  ]
+}
